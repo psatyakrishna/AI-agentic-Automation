@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+requests
+pyjwt
+cryptography
+twilio
+python-dotenv
+python-multipart
